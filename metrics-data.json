@@ -3036,7 +3036,19 @@
       "github_open_issues": 13,
       "github_clones_14d": 0,
       "github_unique_visitors_14d": 0
+    },
+    {
+      "date": "2026-12-01",
+      "npm_daily": 8,
+      "npm_weekly": 51,
+      "npm_monthly": 353,
+      "npm_total": 4148,
+      "github_stars": 2,
+      "github_forks": 0,
+      "github_open_issues": 13,
+      "github_clones_14d": 0,
+      "github_unique_visitors_14d": 0
     }
   ],
-  "last_updated": "2026-11-30T06:32:06Z"
+  "last_updated": "2026-12-01T14:36:13Z"
 }
